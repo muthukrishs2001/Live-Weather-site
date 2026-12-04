@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Liquid Glass Weather App</title>
+    <link rel="stylesheet" href="./index.css" type="text/css" />
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Background Moving Clouds Video -->
+    <div class="bg-media">
+        <video class="bg-video" autoplay muted loop playsinline>
+            <!-- உன் கிட்ட இருக்கிற மேக வீடியோ ஃபைல் பாத் இங்க கொடு -->
+            <!-- <source src="clouds.mp4" type="video/mp4" /> -->
+        </video>
+        <div class="bg-overlay"></div>
+    </div>
+
+    <!-- Main Container Wrapper (All UI lives inside this) -->
+    <div class="container">
+
+        <!-- Top Header: Search Bar & Theme Button -->
+        <header class="top-bar">
+            <div class="search-form">
+                <input type="text" class="search-input" placeholder="Search city or country..." autocomplete="off" />
+                <button type="submit" class="search-btn">Search</button>
+            </div>
+
+            <button type="button" class="theme-btn" id="theme" aria-label="Toggle Theme">
+                🌙 Dark
+            </button>
+        </header>
+
+        <!-- Main Liquid Glass Weather Card -->
+        <main class="weather-card">
+
+            <!-- Left / Top Section: City & Main Temp -->
+            <section class="main-info">
+                <div class="location-box">
+                    <h1 class="city-name" id="countryTxt" title="Chennai, India">-</h1>
+                    <p class="date-time" id="time">Friday, 04 Dec 2026</p>
+                </div>
+
+                <div class="temp-box">
+                    <span class="weather-icon"id="icon">-</span>
+                    <h2 class="temp-value" id="degree">-°C</h2>
+                </div>
+
+                <p class="weather-desc" title="Partly cloudy with gentle coastal breeze">
+                    Partly cloudy with gentle coastal breeze
+                </p>
+            </section>
+
+            <!-- Right / Bottom Section: 4 Stat Sub-Cards -->
+            <section class="stats-grid">
+                <div class="stat-box">
+                    <span class="stat-label">Feels Like</span>
+                    <strong class="stat-value feels-like" id="feel-temp">-°C</strong>
+                </div>
+
+                <div class="stat-box">
+                    <span class="stat-label">Humidity</span>
+                    <strong class="stat-value humidity" id="humidityGround">-%</strong>
+                </div>
+
+                <div class="stat-box">
+                    <span class="stat-label">Wind Speed</span>
+                    <strong class="stat-value wind-speed" id="windSpeed">-km/h</strong>
+                </div>
+
+                <div class="stat-box">
+                    <span class="stat-label">Condition Code</span>
+                    <strong class="stat-value weather-code" id="weatherCode">--</strong>
+                </div>
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="./index.js"></script>
+</body>
+
+</html>
